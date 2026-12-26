@@ -4,6 +4,9 @@ const CategoryIcons = {
   "Game Development": (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-gamepad-2 text-[var(--sec)]"><line x1="6" x2="10" y1="12" y2="12"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="15" x2="15.01" y1="13" y2="13"/><line x1="18" x2="18.01" y1="11" y2="11"/><rect width="20" height="12" x="2" y="6" rx="2"/></svg>
   ),
+  "Game Design": (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-compass text-[var(--sec)]"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/></svg>
+  ),
   "Architecture & Performance": (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-cpu text-[var(--sec)]"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
   ),
@@ -20,6 +23,11 @@ const SkillsList = () => {
       "2D & 3D Mobile/PC Game Development",
       "Gameplay Systems & Mechanics",
       "UI/UX Implementation & Animations",
+    ],
+    "Game Design": [
+      "Core Loops, Mechanics & Game Feel",
+      "Level Progression, Economy & Balancing",
+      "GDD, Feature Specs & Rapid Prototyping",
     ],
     "Architecture & Performance": [
       "Clean Code & Model-View-Controller (MVC)",
